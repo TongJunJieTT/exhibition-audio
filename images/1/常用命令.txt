@@ -1,0 +1,71 @@
+DB2_GRP_LOOKUP=LOCAL,TOKENLOCAL
+
+db2 uncatalog node DCISJR
+db2 uncatalog db DCISJR
+
+db2 catalog tcpip node DCISMST remote 9.119.102.212 server 50000
+db2 catalog db DCISMST as DCISMST at node NODE212
+
+db2 restore db DKCMC into DKCMCL redirect generate script DKCMCL.ddl comprlib db2compr.dll without prompting
+db2 -tf DKCMCL.ddl
+
+db2 force application all
+
+新規テーブル、view：
+select viewname from syscat.views where valid='X'
+
+1.tablespace:
+db2 list tablespaces show detail
+db2 list tablespace containers for 12 show detail
+
+2.resize tablespace:
+
+db2 alter tablespace TS_EXT08_3 resize (file 'c:\DB2\DEBIEBI\TS\TS_EXT08_3' 16384)
+db2 alter tablespace TS_EXT32_1 reduce (file 'c:\DB2\DEBIEBI\TS\TS_EXT32_1' 18000)
+db2 alter tablespace TS_EXT08_2 resize (file 'c:\DB2\DEBIEBI\TS\TS_EXT08_2' 128000)
+db2 alter tablespace TS_NURSE_1 reduce (file 'c:\DB2\DEBIEBI\TS\TS_NURSE_1' 14000)
+db2 alter tablespace TS_EXT08_3 reduce (file 'c:\DB2\DEBIEBI\TS\TS_EXT08_3' 6000)
+db2 alter tablespace TS_ORDER_1 reduce (file 'c:\DB2\DEBIEBI\TS\TS_ORDER_1' 35000)
+db2 alter tablespace TS_INDEX_16K reduce (file 'c:\DB2\DEBIEBI\TS\TS_INDEX_16K' 512)
+db2 alter tablespace TS_KANJA_1 reduce (file 'c:\DB2\DEBIEBI\TS\TS_KANJA_1' 1010000)
+db2 alter tablespace SYSCATSPACE resize (file 'c:\DB2\DMT2EBI\TBS\syscat01.dbf' 2048000)
+
+CONSTRAINT SQL\w+?(?=\s+) 
+
+
+db2move:
+db2move DBNAME export -u cis -p db2admin
+db2move DMIEL import -io insert_update -u cis -p db2admin>a.log
+db2move DMIEL import -io replace_create -u cis -p db2admin>a.log
+
+db2 get db cfg for DMIEL
+db2 update db cfg for DMIEL using LOGFILSIZ 2048
+
+DB2 CREATE TABLE TWAKWAK NOT LOGGED INITIALLY
+db2 ALTER TABLE TWAKWAK ACTIVATE NOT LOGGED INITIALLY
+db2 import from ...
+db2 commit
+
+NURSE:
+select * from TNSASMM where asm_tab_id_num='00009501'  yobi_fld1='1'
+select * from tnsbasm where nurs_ms_lvl = '5301'  
+select * from tnsbasm where nurs_ms_lvl = '5401'  
+select * from tnsbasm where nurs_ms_lvl = '5501'  
+
+select substr(oid,instr(oid,'.')+1,(instr(oid,'.',1,2)-instr(oid,'.')-1) from table1;
+
+db2 export to DEBIEBI_N.del of del select colno, tabname, colname, typename, length, default, nulls, keyseq, remarks from syscat.columns where tabname in (select TABNAME from syscat.tables where TYPE='T' AND tabschema = 'CIS' AND tabname not like 'EXPLAIN_%' AND tabname not like 'ADVISE_%') ORDER BY TABNAME, COLNO ASC
+
+TRUNCATE TABLE TWAKWAK IMMEDIATE;
+
+db2ckbkp -h XXX.XXX.XXX.001
+
+DB2 restore database DCISDEV from "C:\JR_ENV\db" taken at 20170706040324 on "C:\DB2" dbpath on "C:" into DCISJRT
+
+
+DB2 EXPORT TO C:\MyCom\db2\1.del OF DEL lobs TO C:\MyCom\db2\ lobfile 2.del modified BY lobsinfile messages msg.out SELECT * FROM TEMR WHERE PT_ID = '10001000' AND HASSEI_DATE = '2005-04-26' AND SEQ_NO = '13:19:09'
+db2 import from C:\MyCom\db2\1.del of del lobs from C:\MyCom\db2\ modified by lobsinfile replace into TEMR
+
+db2 import from C:\aaa\TEMR.ixf of ixf lobs from C:\aaa\temr modified by lobsinfile insert_update into TEMR
+
+C:\Suport_center\東日本\成育医療\Source\cisv300_20180117\tools\ixf\0000353027

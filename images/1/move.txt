@@ -1,0 +1,127 @@
+
+db2move <database-name> <action> [<option> <value>]
+
+命令解释：
+
+1）、database-name，数据库名；
+
+
+2）、action，是导入导出的命令，包括命令为export、import、load；
+
+
+3）、常用参数
+-u -用户名
+-p -密码
+-tn -表名，导出单一表
+-tf - 文件名，文件中每行记录一个完整的表名
+-ts -表空间名称，用于导出某个表空间下的所有数据
+-tc -表创建者，导出某用户创建的所有数据
+-sn -模式名，用于导出某个模式下的所有数据
+-io - 导入模式，指定DB2的import工具可以运行的一种模式。有效的选项有：   CREATE、   INSERT、   INSERT_UPDATE、   REPLACE   和   REPLACE_CREATE。缺省值为   REPLACE_CREATE。有关这些模式的更多内容，请参阅   DB2   的产品文档，可以从   DB2   技术支持获得这些文档。    
+-lo - load模式，指定DB2的load工具可以运行的一种模式。有效的选项有：INSERT   和   REPLACE。缺省值为   INSERT。   有关这些模式的更多内容，请参阅   DB2   的产品文档，可以从   DB2   技术支持获得这些文档。    
+-l -装载路径，指定要创建或查找的 LOB 文件的位置。必须指定一个或多个绝对路径名。如果指定了多个绝对路径，就必须使用逗号将其分隔开；值之间不允许有空格。缺省值是当前目录。    
+
+
+注：参数指令后，可以跟多个参数值，最多为10个，参数指间用逗号分隔，且不允许有空格。
+
+
+常用导出举例：
+
+1）、全库数据导出，导出语句如下
+db2move db export -u cis -p db2admin
+
+
+2）、导出某个表空间的所有数据
+db2move db export -ts T_KANJA_1 -u cis -p db2admin
+若要导出多个表空间数据，方法如下：
+db2move db export -ts T_KANJA_1,T_KANJA_2 -u cis -p db2admin
+注：上行语句中的"T_KANJA_1,T_KANJA_2"用逗号分隔，且不能有空格
+
+
+3）、导出单一表
+db2move db export -tn TKACDM -u db2admin -p db2admin
+
+
+4）、导出某个模式下的所有数据
+db2move db export -sn CIS -u cis -p db2admin
+
+
+5）、根据配置文件导出数据
+配置文件中记录需要导出的所有表名，必须注意，每行只能写一个完整表名，且要加上所属的schemal名，并以加上双引号
+在此，在db2cmd所在的目录下，创建一个文件，如table.txt，文件中如下编写：
+"cis"."table1"
+"cis"."table2"
+"cis"."table3"
+导出语句为：
+db2move db export -tf table.txt -u cis -p db2admin
+这样就可以根据 table.txt 文件中配置的表，导出相应数据。
+
+
+6）、导出某个用户下的所有数据
+db2move db export -tc CIS -u cis -p db2admin
+
+
+
+7）、通过import，replace数据
+
+db2move db import -io replace_create -u cis -p db2admin
+
+注：-io 后，还可跟 CREATE、INSERT、INSERT_UPDATE 和 REPLACE_CREATE
+
+
+db2move.lst可以编辑，例：
+!"CIS     "."TC22CHK"!tab437.ixf!tab437.msg!
+"CIS     "是schemal名，
+"TC22CHK"是表名，
+tab437.ixf是导出文件，
+tab437.msg是日志文件
+
+
+案例应用场景
+导出的数据库有些表有主键 ， 约束 关系 ，如何快速的导入数据
+方法简述如下：
+1、db2move  dataname export  导出所有的数据
+2、db2look  导出 ddl  语句
+3、db2move dataname import  导入所有的数据
+4、set       恢复约束关系
+具体操作如下：
+
+（1）使用db2move dataname export
+(2) 捕获DDL 语句 ： db2look -d database -e -a -o db2look.sql 
+(3)将数据文件上传到目标服务器上
+（4）创建数据库（已有数据库可以不执行此步）
+db2 create db database
+db2 -tvf db2look.sql
+db2move database load
+
+(5) 验证数据库是否完好
+db2 connect to database
+db2 select * from tablename fetch first 5 row only
+db2  set integrity for tablename immediate checked  
+
+
+
+
+
+解释表
+　　必须首先创建一组特殊的表，即解释表，之后才能捕获解释信息。表 4 列出了所用的各解释表以及各表设计用于容纳的信息。
+　　表 4. 解释表
+　　
+表名	内容
+EXPLAIN_ARGUMENT	包含所用各独立操作符的独特特征（如果存在的话）。
+EXPLAIN_INSTANCE	包含所解释的 SQL 语句的源的基本信息，还有关于进行解释的环境的信息。（EXPLAIN_INSTANCE 表是所有解释信息的主要控制表。其他解释表中的各行数据显式地链接到该表中的各行。）
+EXPLAIN_OBJECT	包含关于为 SQL 语句生成的访问计划所需的数据对象的信息。
+EXPLAIN_OPERATOR	包含 SQL 编译器为满足 SQL 语句而需的所有操作符。
+EXPLAIN_PREDICATE	包含确定特定操作符应用哪些谓词的相关信息。
+EXPLAIN_STATEMENT	包含在得到不同级别的解释信息时存在的 SQL 语句文本。用户输入的原始 SQL 语句存储在该表中，另外还有 DB2 Optimizer 用于选择满足 SQL 语句的访问计划的版本。（后一种版本可能与原始版本的语句略有差异，因为 SQL Precompiler 可能已通过额外的谓词重写和/或增强了该语句。）
+EXPLAIN_STREAM	包含关于各单独操作符和数据对象之间存在的输入输出数据流的信息。（数据对象本身显示于 EXPLAIN_OBJECT 表中，而数据流中涉及的操作符可在 EXPLAIN_OPERATOR 表中找到。）
+ 
+　　典型情况下，解释表用于数据库开发之中，协助应用程序数据，但不会在应用程序代码较为稳定的生产数据库中。出于这方面的原因，它们不会随系统目录表一起作为数据库创建过程的一部分而创建。相反，解释表必须在要应用解释工具的数据库中手动创建，之后才能使用解释工具。幸运的是，使用 Command Line Processor 创建解释表的流程相当简单，您只要建立一个到恰当数据库的连接，并执行名为 EXPLAIN.DDL 的脚本即可，可在 DB2 9 软件最初安装的 “sqllib” 目录下的 “misc” 子目录中找到此脚本。(此文件头部的注释提供了执行方法信息。)
+
+
+DB2 CREATE TABLE A ...... NOT LOGGED INITIALLY; 
+db2 ALTER TABLE A ACTIVATE NOT LOGGED INITIALLY; 
+db2 Insert into a select * from b; 
+db2 commit; 
+commit之前由于打开了not logged intially选项，后面的Sql语句不计日志； 
+commit之后not logged intially选项同时被关闭； 这个时候最好执行备份，因为你这一段数据操作是没有日志的，不利于以后恢复。
