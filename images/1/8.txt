@@ -1,0 +1,547 @@
+{\rtf1 \ansi 
+{\colortbl;
+\red0\green0\blue0;
+\red255\green255\blue255;
+\red255\green0\blue0;
+\red0\green255\blue0;
+\red0\green0\blue255;
+\red0\green255\blue255;
+\red255\green0\blue255;
+\red255\green255\blue0;
+\red0\green0\blue128;
+\red0\green128\blue128;
+\red0\green128\blue0;
+\red128\green0\blue128;
+\red128\green0\blue0;
+\red128\green128\blue0;
+\red128\green128\blue128;
+\red192\green192\blue192;
+\red153\green153\blue255;
+}
+{\fonttbl {
+\f0 Arial;}{
+\f1 Symbol;}{
+\f2 Times New Roman;}{
+\f3 sans-serif;}{
+\f4 SimSun;}{
+\f5 MS Gothic;}
+}
+{\*\generator Apache XML Graphics RTF Library;}
+\fet0 \ftnbj \paperw11960 \paperh16900 \margt1900 \margb920 \margl560 \margr560 \headery1900 \footery920 \itap0 
+\sectd {\header 
+{\ri0 \li0 
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 
+{\*\shppict {\pict \jpegblip \picw85 \pich44 \picwgoal1700 \pichgoal880 ffd8ffe000104a46494600010100000100010000ffdb0043000604050505040605050507060607090f0a09080809130d0e0b0f1613171716131515181b231e181a211a15151e291f212425272827181d2b2e2b262e23262726ffdb004301060707090809120a0a12261915192626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626262626ffc0001108002c005503012200021101031101ffc4001a000003010101010000000000000000000000060705040803ffc4003710000103020403030a060301000000000001020304051100061213071521162251143133364256627195d22332344361c217243741ffc4001a010002030101000000000000000000000000030102060504ffc400291100010303030304020300000000000000010002030411210512314151711461819122a11332e1ffda000c03010002110311003f00f4bd6abf41a1ecf3badd3e97bfab6bcb65219dcd36be9d445ed717b788c6676ff227beb97fea8cfdd8cce26d02bd5ce5bc928993ea9b1bbbbda68ab7b6f568b6d6906d7b1d57f04e2554da7cfaa4d6e0d321701a74b76fb71e334a71c5d8126c94824d8027e431a4a1d3696a29c48f790473918c9e718c24b9ee06caecf667cb4cd258acbd98696dd3242cb6ccd5cc6c32e2baf752b27493dd57407d93e18e1edfe44f7d72ff00d519fbb0bd51cb1995ee1e52e8cce5ec84e54e3c9538f42910dc34c6d3773bcca00d417de4dc91ed2fc7138e5f3f9972bf22e03730def27f24da56eeeead3b7a2d7d5aba5ad7bf4c5a974ca39c3bf33827823807078fda1cf70e8ad9173be4b972598b1737d0e4487d61b69a6aa2ca96e289b04a4055c924d8018d8a9542052e1393aa7363c188d5b72449752db68b9005d4a200b9207cce21358cb19968b1932ab397b8254c8eb586d2ecc86e3282a2090905400bd8136fe0e1e69d2332e6ee1e551b79fc85986a6a9296d94c75392a985292dab4bc0dd5ac778803cddc385d46994ecd9246fbb09009b8efd0dadf680f27046530f6ff00227beb97fea8cfdd8dca6d4205521373a99363ce88edf6e446752e36bb120d949241b1047cc63cf752a7cfa5cd720d4e1701a0cb6adb91e4b4a6dc45c022e950045c107e47150e175618465698dceaa64b4a298b538a4e567c0871582356a5827b84a83a49e82c2fe389afd2a286012c249c8ec707c0f086bc9362986a59bf29d2e6b906a79a28f065b56dc8f267b4db88b8045d2a5022e083f23829b9bf29d526b706999a28f3a5bb7db8f1a7b4e38bb024d9295126c013f2188754aa13ea935c9d539bc069d2ddb6e4892ea9c7176000ba944936000f90c37f0de815ee754eaef24e17728fc5ff007f2dc55eff00e55a3f09cb69fcddd575f36a1e7c3a7d229e0a72f7bc8701dc589b7031fea812126c157b060c18cb27a310ee1bfae94eff008f7eefab7faff44bf45fdbe1d58afd6abf41a1ecf3badd3e97bfab6bcb65219dcd36be9d445ed717b788c45f24d42052f33c29d539bc168311ad7b92288ea5b968ba1406da9440172403f0938d269513fd2ce769c8c7be1dc7749791b82bd62015d90fc4cdd519515fe094790c541c71a767a8a66b6a0e1214e91d43a08ba88f6af8b43d99f2d334962b2f661a5b74c90b2db335731b0cb8aebdd4ac9d24f755d01f64f8622f2a45265e6e7a54a7f825228efd40b8ebaea92a9ae305cb95289ee974a4dc93d357f18be891bd8e90bda6d6b71f63cfb22437b22b199f32d6a3262d6730f04aa71d0b0e25a9931c7901401014028917b122ff00c9c58f2553e040cb507c86151e2794b2dc87f9234944475d5213a9c6ec3bc9361627a948189a66ff00f1af2d6bb1dfe26e61bc3739c793ed6d6955edb7d756ad3fc5affc61bf2057f6b26bd3b30d6f27a22417847448a04ab418ed04a021b52966c9502ab5ba0b145bcf86ea4d32d234c2c2d17feb6b13f014330eca46e247ae951ff8f7ed7ac9faff00448f4bfd7e1d38fad1e731409399a9132a5c22811de8cfc66d8864455bcfa494b6996d1511a2c56168ba88b9009eb8e1ced508154ccf3675326f05a7447746dc8adba9725aec8483b8a4920d88207c20635f8a747629b5c6a543a5f0aa1c79c8538e3b9a580dc87dfd44b8a0400142ca4127a9b937f38c7499b7f8a1a7931b9bfb1b4aa752425572368a6b1334f0186ebce35a94cd9a3a128364aefde577fbc9b0d20a0dceae968e1bfa974ef57ff77d5bfd07a55fa2fedf16ac20e7ba3b145a1e5e8add2f8554c90b438e4c6abcc066397ca5a0b5461606d71624f5b06ef86be1bd7e83c969d42e7793f9bfe2ff00a196e52363f32d7f84ddf57e5ef2ba79f51f363c1a9bcd4d08918091b8fd0dc2f8e8accfc5d629e3060c18c82f4247e26d02bd5ce5bc928993ea9b1bbbbda68ab7b6f568b6d6906d7b1d57f04e11bb019efdcae0f7d2defb7171c18ec536af3d3442260161defe7ba598c137539a8e58ccaf70f29746672f64272a71e4a9c7a14886e1a6369bb9de65006a0bef26e48f697e3854ec067bf72b83df4b7bedc5c7062d16b3511021a06493d7afca0c60a89c5e1fe745496532b277089a8e5603ae354879c5a537ea5292121440f30245fc479f142afe58619c9f3e8d94f2f65b6d721687130a7c3020b8ad68d4a710d8ea74a7a1b79d29f0c3560c2a7d56a267b5ceb0da6f617b1f395218028776033dfb95c1efa5bdf6e2999d681cf394e9a265faa6c4d479473b8bbdb7155e9767a1b386c8b5fbbd3aff00e61970609b559e67b5e4005b7b5afd7e501800b247e26d02bd5ce5bc928993ea9b1bbbbda68ab7b6f568b6d6906d7b1d57f04e30f24e50cd94bccf0a754f2bf0da0c46b5ee48a24075b968ba1406da949005c900fc24e2a983111ea73474fe9c01b6c475be7e7dd05809ba3060c18e5abaffd9}}
+\par 
+}
+}
+{\ri0 \li0 
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 {
+{\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \brdrcf17 \brdrs \brdrw40 \clbrdrl \clbrdrr \trql \clvertalt \cellx10540 
+\intbl 
+{\b0 \cf1 \f0 \ri0 \i0 \ql \li0 \fs24 
+\cell 
+}\b0 \cf1 \f0 \ri0 \i0 \ql \fs24 \li0 \intbl \row }}
+}
+}}{\footer 
+{\ri0 \li0 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u26085\'3f\u26399\'3f: 12-Jan-2017
+\par 
+}
+}
+}
+{\ri0 \li0 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \i0 \ul0 \fs20 \f4 \chpgn }
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+-
+}
+{\field {\*\fldinst { PAGEREF "pageNumberCitation1" } }{\fldrslt# }}
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u39029\'3f
+\par 
+}
+}
+}
+{\ri0 \li0 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u36164\'3f\u28304\'3f\u32463\'3f\u29702\'3f:
+\par 
+}
+}
+}}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 {
+{\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrl \trql \clvertalt \cellx6600 
+\clbrdrt \clbrdrr \trql \clvertalt \cellx10360 
+\intbl 
+{\b0 \cf17 \f4 \ri0 \i0 \ql \li0 \fs28 
+{\strike0 \b0 \cf17 \f4 \ul0 \i0 \fs28 \sa0 \sb200 
+\u20189\'3f \u20426\'3f\u26480\'3f
+\cell 
+}
+}\strike0 \b0 \cf17 \f4 \ul0 \ri0 \i0 \ql \fs28 \li0 \sa0 \sb200 \intbl \intbl 
+{\b0 \cf17 \f4 \ri0 \i0 \ql \li0 \fs28 
+{\strike0 \b0 \cf17 \f4 \ul0 \i0 \fs28 \sa0 \sb200 
+Global Business Services
+\cell 
+}
+}\strike0 \b0 \cf17 \f4 \ul0 \ri0 \i0 \ql \fs28 \li0 \sa0 \sb200 \intbl \row }
+{\trowd \itap0 \trleft0 
+\clbrdrb \clbrdrl \trql \clvertalt \cellx6600 
+\clbrdrb \clbrdrr \trql \cellx10360 
+\intbl 
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 
+\cell 
+}\b0 \cf1 \f3 \ri0 \i0 \ql \fs24 \li0 \intbl \ql \intbl \cell \row }}
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 {
+{\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \brdrcf17 \brdrs \brdrw40 \clbrdrl \trql \clvertalt \cellx10360 
+\clbrdrt \clbrdrb \clbrdrr \trql \cellx10460 
+\intbl 
+{\b1 \cf17 \f4 \ri0 \i0 \ql \li0 \fs24 
+{\strike0 \b1 \cf17 \f4 \ul0 \i0 \fs24 \sa0 \sb0 
+\u25945\'3f\u32946\'3f\u32972\'3f\u26223\'3f
+\cell 
+}
+}\strike0 \b1 \cf17 \f4 \ul0 \ri0 \i0 \ql \fs24 \li0 \sa0 \sb0 \intbl \ql \intbl \cell \row }}
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 {
+{\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \clbrdrl \trql \clvertalt \cellx2440 
+\clbrdrt \clbrdrb \clbrdrr \trql \clvertalt \cellx10280 
+\intbl 
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li200 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+\u23398\'3f\u21382\'3f
+\cell 
+}
+}\strike0 \b1 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li200 \sa0 \sb200 \intbl \intbl 
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 \b0 \cf1 \f3 \ri0 \i0 \ql \fs24 \li0 \pard{
+{\intbl \itap2 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+\u26412\'3f\u31185\'3f \u27605\'3f\u19994\'3f\u20110\'3f \u36890\'3f\u20449\'3f\u24037\'3f\u31243\'3f
+\nestcell 
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb200 {\nonesttables \par }{\*\nesttableprops \trowd \trleft0 
+\clbrdrt \clbrdrl \clbrdrr \trql \clvertalt \cellx7840 
+\nestrow}{\nonesttables \par }}
+{\intbl \itap2 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u21513\'3f\u26519\'3f\u24037\'3f\u31243\'3f\u25216\'3f\u26415\'3f\u24072\'3f\u33539\'3f\u23398\'3f\u38498\'3f, \u20013\'3f\u22269\'3f
+\nestcell 
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb0 {\nonesttables \par }{\*\nesttableprops \trowd \trleft0 
+\clbrdrl \clbrdrr \trql \clvertalt \cellx7840 
+\nestrow}{\nonesttables \par }}
+{\intbl \itap2 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+\nestcell 
+}\b0 \cf1 \f4 \ri0 \i0 \ql \fs20 \li0 {\nonesttables \par }{\*\nesttableprops \trowd \trleft0 
+\clbrdrb \clbrdrl \clbrdrr \trql \clvertalt \cellx7840 
+\nestrow}{\nonesttables \par }}}\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \clbrdrl \trql \clvertalt \cellx2440 
+\clbrdrt \clbrdrb \clbrdrr \trql \clvertalt \cellx10280 
+\intbl 
+}\intbl \cell \row }}
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 {
+{\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \clbrdrl \trql \clvertalt \cellx2440 
+\clbrdrt \clbrdrb \clbrdrr \trql \clvertalt \cellx9360 
+\intbl 
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li200 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+\u35821\'3f\u35328\'3f
+\cell 
+}
+}\strike0 \b1 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li200 \sa0 \sb200 \intbl \intbl 
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 \b0 \cf1 \f3 \ri0 \i0 \ql \fs24 \li0 \pard{
+{\intbl \itap2 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u33521\'3f\u35486\'3f
+\nestcell 
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb0 {\nonesttables \par }
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u27969\'3f\u21033\'3f
+\nestcell 
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb0 {\nonesttables \par }{\*\nesttableprops \trowd \trleft0 
+\clbrdrt \clbrdrl \trql \clvertalt \cellx3460 
+\clbrdrt \clbrdrr \trql \clvertalt \cellx6920 
+\nestrow}{\nonesttables \par }}
+{\intbl \itap2 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u26085\'3f\u26412\'3f\u35486\'3f
+\nestcell 
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb0 {\nonesttables \par }
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u22522\'3f\u26412\'3f
+\nestcell 
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb0 {\nonesttables \par }{\*\nesttableprops \trowd \trleft0 
+\clbrdrl \trql \clvertalt \cellx3460 
+\clbrdrr \trql \clvertalt \cellx6920 
+\nestrow}{\nonesttables \par }}
+{\intbl \itap2 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u20013\'3f\u25991\'3f\u65288\'3f\u31777\'3f\u39636\'3f\u65289\'3f
+\nestcell 
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb0 {\nonesttables \par }
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u27969\'3f\u21033\'3f
+\nestcell 
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb0 {\nonesttables \par }{\*\nesttableprops \trowd \trleft0 
+\clbrdrb \clbrdrl \trql \clvertalt \cellx3460 
+\clbrdrb \clbrdrr \trql \clvertalt \cellx6920 
+\nestrow}{\nonesttables \par }}}\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \clbrdrl \trql \clvertalt \cellx2440 
+\clbrdrt \clbrdrb \clbrdrr \trql \clvertalt \cellx9360 
+\intbl 
+}\intbl \cell \row }}
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 {
+{\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \brdrcf17 \brdrs \brdrw40 \clbrdrl \trql \clvertalt \cellx10260 
+\intbl 
+{\b1 \cf17 \f4 \ri0 \i0 \ql \li0 \fs24 
+{\strike0 \b1 \cf17 \f4 \ul0 \i0 \fs24 \sa0 \sb400 
+\u24037\'3f\u20316\'3f\u32463\'3f\u39564\'3f
+\cell 
+}
+}\strike0 \b1 \cf17 \f4 \ul0 \ri0 \i0 \ql \fs24 \li0 \sa0 \sb400 \intbl \row }}
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 {
+{\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrl \trql \clvertalt \cellx2440 
+\clbrdrt \clbrdrr \trql \clvertalt \cellx10280 
+\intbl 
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li200 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+\u22522\'3f\u26412\'3f\u20449\'3f\u24687\'3f
+\cell 
+}
+}\strike0 \b1 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li200 \sa0 \sb200 \intbl \intbl 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u25105\'3f\u26159\'3f\u20189\'3f\u20426\'3f\u26480\'3f\u65292\'3f2015\u24180\'3f\u27605\'3f\u19994\'3f\u20110\'3f\u21513\'3f\u26519\'3f\u24037\'3f\u31243\'3f\u25216\'3f\u26415\'3f\u31034\'3f\u33539\'3f\u23398\'3f\u38498\'3f\u65292\'3f\u19987\'3f\u19994\'3f\u26159\'3f\u36890\'3f\u20449\'3f\u24037\'3f\u31243\'3f\u65292\'3f2015\u24180\'3f\line 3\u26376\'3f\u22312\'3f\u22823\'3f\u36830\'3f\u20013\'3f\u36719\'3f\u22269\'3f\u38469\'3f\u21442\'3f\u21152\'3f\u20102\'3fJava\u21644\'3fIT\u26085\'3f\u35821\'3f\u30340\'3f\u22521\'3f\u35757\'3f\u12290\'3f\u27605\'3f\u19994\'3f\u21518\'3f\u22312\'3fIBM\u23545\'3f\u26085\'3f\u21307\'3f\u30103\'3f\u30340\'3f\u39033\'3f\line \u30446\'3f\u20174\'3f\u20107\'3fC/C++\u30340\'3f\u24320\'3f\u21457\'3f\u19982\'3f\u27979\'3f\u35797\'3f\u12290\'3f\u39033\'3f\u30446\'3f\u26399\'3f\u38388\'3f\u33021\'3f\u22815\'3f\u29420\'3f\u31435\'3f\u23436\'3f\u25104\'3f8MD\u30340\'3f\u24320\'3f\u21457\'3f\u20316\'3f\u19994\'3f\u65292\'3f\u29420\'3f\u31435\'3f\u23436\'3f\u25104\'3f\line ITa\u24335\'3f\u26679\'3f\u20070\'3f\u30340\'3f\u20070\'3f\u20889\'3f\u65292\'3f\u25552\'3fQ&A\u65292\'3f\u20063\'3f\u26366\'3f\u21327\'3f\u21161\'3fLeader\u20998\'3f\u37197\'3f\u32479\'3f\u35745\'3fBUG\u12290\'3f\line 
+\cell 
+}
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb0 \intbl \row }
+{\trowd \itap0 \trleft0 
+\clbrdrl \trql \clvertalt \cellx2440 
+\clbrdrr \trql \clvertalt \cellx10280 
+\intbl 
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li200 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+\u20027\'3f\u35201\'3f\u25216\'3f\u33021\'3f
+\cell 
+}
+}\strike0 \b1 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li200 \sa0 \sb200 \intbl \intbl 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+C/C++ \u24320\'3f\u21457\'3f\line Java/J2EE \u24320\'3f\u21457\'3f\line Java Scripts \u24320\'3f\u21457\'3f\line 
+\cell 
+}
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb200 \intbl \row }
+{\trowd \itap0 \trleft0 
+\clbrdrb \clbrdrl \trql \cellx2440 
+\clbrdrb \clbrdrr \trql \cellx10280 
+\ql \intbl \cell \ql \intbl \cell \row }}
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 {
+{\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \clbrdrl \trql \clvertalt \cellx2440 
+\clbrdrt \clbrdrb \clbrdrr \trql \clvertalt \cellx10280 
+\intbl 
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li200 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+\u32844\'3f\u19994\'3f\u29983\'3f\u28079\'3f
+\cell 
+}
+}\strike0 \b1 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li200 \sa0 \sb200 \intbl \intbl 
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 \b0 \cf1 \f3 \ri0 \i0 \ql \fs24 \li0 \pard{
+{\intbl \itap2 
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+07/2015 - \u21040\'3f\u30446\'3f\u21069\'3f\u20026\'3f\u27490\'3f
+\par 
+}
+}
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+}
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+IBM, \u20013\'3f\u22269\'3f
+\par 
+}
+}
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u23545\'3f\u26085\'3f\u21307\'3f\u30103\'3f
+\par 
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u22312\'3f\u23545\'3f\u26085\'3f\u21307\'3f\u30103\'3f\u30340\'3f\u39033\'3f\u30446\'3f\u20174\'3f\u20107\'3fC/C++\u30340\'3f\u24320\'3f\u21457\'3f\u21644\'3f\u27979\'3f\u35797\'3f\u24037\'3f\u20316\'3f\u12290\'3f
+\nestcell 
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb0 {\nonesttables \par }{\*\nesttableprops \trowd \trleft0 
+\clbrdrt \clbrdrb \clbrdrl \clbrdrr \trql \clvertalt \cellx7840 
+\nestrow}{\nonesttables \par }}}\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \clbrdrl \trql \clvertalt \cellx2440 
+\clbrdrt \clbrdrb \clbrdrr \trql \clvertalt \cellx10280 
+\intbl 
+}\intbl \cell \row }}
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 {
+{\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \clbrdrl \trql \cellx2440 
+\clbrdrt \clbrdrb \clbrdrr \trql \clvertalt \cellx10280 
+\ql \intbl \cell \intbl 
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 
+\cell 
+}\b0 \cf1 \f3 \ri0 \i0 \ql \fs24 \li0 \intbl \row }}
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 {
+{\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \clbrdrl \trql \cellx2440 
+\clbrdrt \clbrdrb \clbrdrr \trql \clvertalt \cellx10280 
+\ql \intbl \cell \intbl 
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 
+\cell 
+}\b0 \cf1 \f3 \ri0 \i0 \ql \fs24 \li0 \intbl \row }}
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 {
+{\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \clbrdrl \trql \clvertalt \cellx2440 
+\clbrdrt \clbrdrb \clbrdrr \trql \clvertalt \cellx10300 
+\intbl 
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li200 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+IBM\u24037\'3f\u20316\'3f\u32463\'3f\u39564\'3f
+\cell 
+}
+}\strike0 \b1 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li200 \sa0 \sb200 \intbl \intbl 
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 \b0 \cf1 \f3 \ri0 \i0 \ql \fs24 \li0 \pard{
+{\intbl \itap2 
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+05/2016 - \u21040\'3f\u30446\'3f\u21069\'3f\u20026\'3f\u27490\'3f
+\par 
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+9 \u20010\'3f\u26376\'3f
+\par 
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+CIS
+\par 
+}
+}
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u19977\'3f\u37325\'3f\u22823\'3f\u23398\'3f\u21307\'3f\u23398\'3f\u37096\'3f\u38468\'3f\u23646\'3f\u30149\'3f\u38498\'3f
+\par 
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \i0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul1 \i0 \fs20 \sa0 \sb0 
+\u39033\'3f\u30446\'3f\u25551\'3f\u36848\'3f: 
+}
+}
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u20027\'3f\u35201\'3f\u24037\'3f\u20316\'3f\u26159\'3fC/C++\u30340\'3f\u24320\'3f\u21457\'3f\u21644\'3f\u27979\'3f\u35797\'3f\u20197\'3f\u21450\'3fbug\u20462\'3f\u27491\'3f\u12290\'3f
+\par 
+}
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \i0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul1 \i0 \fs20 \sa0 \sb0 
+\u20027\'3f\u35201\'3f\u24037\'3f\u20316\'3f\u20869\'3f\u23481\'3f: 
+}
+}
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u31532\'3f\u19968\'3f\u20010\'3f\u38454\'3f\u27573\'3f\u26159\'3f\u23545\'3f\u31995\'3f\u32479\'3f\u36827\'3f\u34892\'3f\u27979\'3f\u35797\'3f\u12290\'3f\line \u31532\'3f\u20108\'3f\u20010\'3f\u38454\'3f\u27573\'3f\u26159\'3fC/C++\u30340\'3f\u24320\'3f\u21457\'3f\u21644\'3f\u27979\'3f\u35797\'3f\u12290\'3f\u20174\'3f\u24335\'3f\u26679\'3f\u20070\'3f\u30340\'3f\u29702\'3f\u35299\'3f\u21040\'3f\u24320\'3f\u21457\'3f,\u20070\'3f\u20889\'3fITa\u24335\'3f\u26679\'3f\u20070\'3f,\u20877\'3f\u21040\'3f\u27979\'3f\u35797\'3f\u12290\'3f\u39033\'3f\u30446\'3f\u24320\'3f\u22987\'3f\u33267\'3f\u20170\'3f\u29420\'3f\u31435\'3f\u23436\'3f\u25104\'3f\u20102\'3f24\u26412\'3f\u24320\'3f\u21457\'3f\u20316\'3f\u19994\'3f\u12290\'3f\u28155\'3f\u21152\'3f\u25511\'3f\u20214\'3f\u65292\'3f\u26032\'3f\u35268\'3f\u30011\'3f\u38754\'3f\u65292\'3f\u24080\'3f\u31080\'3f\u30340\'3f\u21360\'3f\u21047\'3f\u26426\'3f\u33021\'3f\u65292\'3fCSV\u20986\'3f\u21147\'3f\u26426\'3f\u33021\'3f\u31561\'3f\u30342\'3f\u21487\'3f\u20197\'3f\u29420\'3f\u31435\'3f\u23436\'3f\u25104\'3f\u12290\'3f\u21487\'3f\u20197\'3f\u25552\'3fQ&A\u12290\'3f\line \u31532\'3f\u19977\'3f\u20010\'3f\u38454\'3f\u27573\'3f\u26159\'3f\u20462\'3f\u25913\'3fBUG\u65292\'3f\u24182\'3f\u21327\'3f\u21161\'3fLeader\u23545\'3f\u27599\'3f\u22825\'3f\u30340\'3fBUG\u36827\'3f\u34892\'3f\u20998\'3f\u37197\'3f,\u32479\'3f\u35745\'3f\u23436\'3f\u25104\'3f\u24773\'3f\u20917\'3f\u12290\'3f\u21487\'3f\u20197\'3f\u20462\'3f\u25913\'3f\u20182\'3f\u20154\'3f\u30340\'3fBUG\u12290\'3f\line \u39033\'3f\u30446\'3f\u26399\'3f\u38388\'3f\u33021\'3f\u22815\'3f\u25353\'3f\u26102\'3f\u19988\'3f\u39640\'3f\u36136\'3f\u37327\'3f\u30340\'3f\u23436\'3f\u25104\'3f\u24037\'3f\u20316\'3f\u12290\'3f
+\nestcell 
+}
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb0 {\nonesttables \par }{\*\nesttableprops \trowd \trleft0 
+\clbrdrt \clbrdrl \clbrdrr \trql \clvertalt \cellx7860 
+\nestrow}{\nonesttables \par }}
+{\intbl \itap2 
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+07/2015 - 04/2016
+\par 
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+10 \u20010\'3f\u26376\'3f
+\par 
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+CIS
+\par 
+}
+}
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u31119\'3f\u20117\'3f\u22823\'3f\u23398\'3f\u21307\'3f\u23398\'3f\u37096\'3f\u38468\'3f\u23646\'3f\u30149\'3f\u38498\'3f
+\par 
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \i0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul1 \i0 \fs20 \sa0 \sb0 
+\u39033\'3f\u30446\'3f\u25551\'3f\u36848\'3f: 
+}
+}
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u20027\'3f\u35201\'3f\u24037\'3f\u20316\'3f\u26159\'3fC/C++\u30340\'3f\u24320\'3f\u21457\'3f\u21644\'3f\u27979\'3f\u35797\'3f\u20197\'3f\u21450\'3fbug\u20462\'3f\u27491\'3f\u12290\'3f
+\par 
+}
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \i0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul1 \i0 \fs20 \sa0 \sb0 
+\u20027\'3f\u35201\'3f\u24037\'3f\u20316\'3f\u20869\'3f\u23481\'3f: 
+}
+}
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u31532\'3f\u19968\'3f\u20010\'3f\u38454\'3f\u27573\'3f\u26159\'3f\u23545\'3f\u31995\'3f\u32479\'3f\u36827\'3f\u34892\'3f\u27979\'3f\u35797\'3f\u65292\'3f\u20070\'3f\u20889\'3fITa\u27979\'3f\u35797\'3f\u24335\'3f\u26679\'3f\u20070\'3f\u65292\'3f\u29087\'3f\u24713\'3f\u21508\'3f\u20010\'3fAPP\u21450\'3f\u19994\'3f\u21153\'3f\u12290\'3f\line \u31532\'3f\u20108\'3f\u20010\'3f\u38454\'3f\u27573\'3f\u26159\'3fC/C++\u30340\'3f\u24320\'3f\u21457\'3f\u21644\'3f\u27979\'3f\u35797\'3f\u12290\'3f\u20174\'3f\u24335\'3f\u26679\'3f\u20070\'3f\u30340\'3f\u29702\'3f\u35299\'3f\u21040\'3f\u24320\'3f\u21457\'3f\u65292\'3f\u20070\'3f\u20889\'3fITa\u24335\'3f\u26679\'3f\u20070\'3f\u65292\'3f\u20877\'3f\u21040\'3f\u27979\'3f\u35797\'3f\u12290\'3f\u24320\'3f\u21457\'3f\u26399\'3f\u38388\'3f\u36824\'3f\u25285\'3f\u24403\'3f\u30340\'3f\u25104\'3f\u26524\'3f\u29289\'3f\u30340\'3freview\u24037\'3f\u20316\'3f\u65292\'3f\u23545\'3f\u22823\'3f\u23478\'3f\u25552\'3f\u20132\'3f\u30340\'3f\u25104\'3f\u26524\'3f\u29289\'3f\u30340\'3f\u36827\'3f\u34892\'3fcheck\u65292\'3f\u20027\'3f\u35201\'3f\u26597\'3f\u30475\'3f\u26159\'3f\u21542\'3f\u26377\'3f\u25991\'3f\u20214\'3f\u28431\'3f\u25552\'3f\u65292\'3f\u26816\'3f\u26597\'3fITa\u24335\'3f\u26679\'3f\u20070\'3f\u20070\'3f\u20889\'3f\u26159\'3f\u21542\'3f\u19981\'3f\u23545\'3f\u12290\'3f\u25285\'3f\u24403\'3freview\u24037\'3f\u20316\'3f\u21518\'3f\u65292\'3f\u32452\'3f\u37324\'3f\u27809\'3f\u26377\'3f\u25991\'3f\u20214\'3f\u28431\'3f\u25552\'3f\u20107\'3f\u20214\'3f\u21457\'3f\u29983\'3f\u12290\'3f\u27492\'3f\u22806\'3f\u65292\'3f\u36824\'3f\u25285\'3f\u24403\'3f\u20102\'3fC#\u24335\'3f\u26679\'3f\u20070\'3f\u30340\'3f\u20070\'3f\u20889\'3f\u24037\'3f\u20316\'3f\u12290\'3f\line \u31532\'3f\u19977\'3f\u20010\'3f\u38454\'3f\u27573\'3f\u26159\'3f\u20462\'3f\u25913\'3fBUG\u65292\'3f\u24182\'3f\u21327\'3f\u21161\'3fLeader\u23545\'3f\u27599\'3f\u22825\'3f\u30340\'3fBUG\u36827\'3f\u34892\'3f\u20998\'3f\u37197\'3f\u65292\'3f\u32479\'3f\u35745\'3f\u23436\'3f\u25104\'3f\u24773\'3f\u20917\'3f\u12290\'3f\line \u39033\'3f\u30446\'3f\u26399\'3f\u38388\'3f\u33021\'3f\u22815\'3f\u25353\'3f\u26102\'3f\u19988\'3f\u39640\'3f\u36136\'3f\u37327\'3f\u30340\'3f\u23436\'3f\u25104\'3f\u24037\'3f\u20316\'3f\u12290\'3f
+\nestcell 
+}
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb0 {\nonesttables \par }{\*\nesttableprops \trowd \trleft0 
+\clbrdrl \clbrdrr \trql \clvertalt \cellx7860 
+\nestrow}{\nonesttables \par }}
+{\intbl \itap2 
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+03/2015 - 06/2015
+\par 
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+4 \u20010\'3f\u26376\'3f
+\par 
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb200 
+\u21513\'3f\u26519\'3f\u24037\'3f\u31243\'3f\u25216\'3f\u26415\'3f\u24072\'3f\u33539\'3f\u23398\'3f\u38498\'3f
+\par 
+}
+}
+{\b1 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\strike0 \b1 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+-
+\par 
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \i0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul1 \i0 \fs20 \sa0 \sb0 
+\u39033\'3f\u30446\'3f\u25551\'3f\u36848\'3f: 
+}
+}
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+  \u26412\'3f\u31995\'3f\u32479\'3f\u34701\'3f\u21512\'3f\u20102\'3f\u28909\'3f\u37322\'3f\u30005\'3f\u32418\'3f\u22806\'3f\u20256\'3f\u24863\'3f\u22120\'3f\u37319\'3f\u38598\'3f\u25216\'3f\u26415\'3f\u19982\'3f\u21333\'3f\u29255\'3f\u26426\'3f\u25511\'3f\u21046\'3f\u25216\'3f\u26415\'3f\u65292\'3f\u30740\'3f\u21046\'3f\u20102\'3f\u22522\'3f\u20110\'3f\u21333\'3f\u29255\'3f\u26426\'3f\u30340\'3f\u38450\'3f\u30423\'3f\u25253\'3f\u35686\'3f\u22120\'3f\u12290\'3f\u25253\'3f\u35686\'3f\u22120\'3f\u20027\'3f\u35201\'3f\u30001\'3f\u20154\'3f\u20307\'3f\u20449\'3f\u21495\'3f\u26816\'3f\u27979\'3f\u30005\'3f\u36335\'3f\u12289\'3f\u20302\'3f\u39057\'3f\u24102\'3f\u36890\'3f\u25918\'3f\u22823\'3f\u30005\'3f\u36335\'3f\u12289\'3f\u29366\'3f\u24577\'3f\u26174\'3f\u31034\'3f\u30005\'3f\u36335\'3f\u12289\'3f\u39537\'3f\u21160\'3f\u25191\'3f\u34892\'3f\u22768\'3f\u20809\'3f\u25253\'3f\u35686\'3f\u30005\'3f\u36335\'3f\u12289\'3f\u20197\'3f\u21450\'3f\u20316\'3f\u20026\'3f\u20027\'3f\u35201\'3f\u26680\'3f\u24515\'3f\u30340\'3fAT89C51\u21333\'3f\u29255\'3f\u26426\'3f\u25511\'3f\u21046\'3f\u30005\'3f\u36335\'3f\u26500\'3f\u25104\'3f\u12290\'3f\line \u24403\'3f\u25253\'3f\u35686\'3f\u22120\'3f\u22788\'3f\u20110\'3f\u24067\'3f\u38450\'3f\u29366\'3f\u24577\'3f\u26102\'3f\u65292\'3f\u20197\'3fAT89C51\u21333\'3f\u29255\'3f\u26426\'3f\u20026\'3f\u24037\'3f\u20316\'3f\u22788\'3f\u29702\'3f\u22120\'3f\u30340\'3f\u26680\'3f\u24515\'3f\u65292\'3f\u22806\'3f\u32622\'3f\u28909\'3f\u37322\'3f\u30005\'3f\u32418\'3f\u22806\'3f\u20256\'3f\u24863\'3f\u25506\'3f\u22836\'3f\u19982\'3f\u33778\'3f\u28037\'3f\u23572\'3f\u36879\'3f\u38236\'3f\u23545\'3f\u20154\'3f\u20307\'3f\u20449\'3f\u21495\'3f\u36827\'3f\u34892\'3f\u37319\'3f\u38598\'3f\u22788\'3f\u29702\'3f\u65292\'3f\u36890\'3f\u36807\'3f\u20302\'3f\u39057\'3f\u24102\'3f\u36890\'3f\u25918\'3f\u22823\'3f\u30005\'3f\u36335\'3f\u22788\'3f\u29702\'3f\u65292\'3f\u32463\'3f\u21333\'3f\u29255\'3f\u26426\'3f\u20869\'3f\u37096\'3f\u36719\'3f\u20214\'3f\u32534\'3f\u31243\'3f\u22788\'3f\u29702\'3f\u21518\'3f\u65292\'3f\u21333\'3f\u29255\'3f\u26426\'3f\u36755\'3f\u20986\'3f\u25511\'3f\u21046\'3f\u20449\'3f\u21495\'3f\u65292\'3f\u39537\'3f\u21160\'3f\u22768\'3f\u20809\'3f\u25253\'3f\u35686\'3f\u30005\'3f\u36335\'3f\u24320\'3f\u22987\'3f\u25253\'3f\u35686\'3f\u65292\'3f\u21516\'3f\u26102\'3f\u25968\'3f\u30721\'3f\u31649\'3f\u26174\'3f\u31034\'3f\u23383\'3f\u27597\'3fE\u12290\'3f\line 
+\par 
+}
+}
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs20 
+{\b0 \cf1 \f4 \i0 \fs20 
+{\strike0 \b0 \cf1 \f4 \ul1 \i0 \fs20 \sa0 \sb0 
+\u20027\'3f\u35201\'3f\u24037\'3f\u20316\'3f\u20869\'3f\u23481\'3f: 
+}
+}
+{\strike0 \b0 \cf1 \f4 \ul0 \i0 \fs20 \sa0 \sb0 
+\u26597\'3f\u25214\'3f\u36164\'3f\u26009\'3f\line \u32534\'3f\u20889\'3f\u31243\'3f\u24207\'3f\line \u32472\'3f\u21046\'3f\u30005\'3f\u36335\'3f\u22270\'3f\line \u28938\'3f\u25509\'3f\u20803\'3f\u20214\'3f\line \u25776\'3f\u20889\'3f\u35770\'3f\u25991\'3f
+\nestcell 
+}
+}
+}\strike0 \b0 \cf1 \f4 \ul0 \ri0 \i0 \ql \fs20 \li0 \sa0 \sb0 {\nonesttables \par }{\*\nesttableprops \trowd \trleft0 
+\clbrdrb \clbrdrl \clbrdrr \trql \clvertalt \cellx7860 
+\nestrow}{\nonesttables \par }}}\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \clbrdrl \trql \clvertalt \cellx2440 
+\clbrdrt \clbrdrb \clbrdrr \trql \clvertalt \cellx10300 
+\intbl 
+}
+}\intbl \cell \row }}
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 {
+{\trowd \itap0 \trleft0 
+\clbrdrt \clbrdrb \brdrcf17 \brdrs \brdrw40 \clbrdrl \trql \clvertalt \cellx10040 
+\clbrdrt \clbrdrb \clbrdrr \trql \cellx10060 
+\intbl 
+{\b1 \cf17 \f4 \ri0 \i0 \ql \li0 \fs24 
+\cell 
+}\b1 \cf17 \f4 \ri0 \i0 \ql \fs24 \li0 \intbl \ql \intbl \cell \row }}
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 
+}
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs24 
+{\b0 \cf1 \f4 \ri0 \i0 \ql \li0 \fs24 
+{\*\bkmkstart end}{\*\bkmkend end}
+}
+}
+{\b0 \cf1 \f3 \ri0 \i0 \ql \li0 \fs24 
+{\*\bkmkstart pageNumberCitation1}{\*\bkmkend pageNumberCitation1}
+}}
